@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="riosFlowTitle riosFlowDesc">
+  <title id="riosFlowTitle">RiosAI Automations workflow</title>
+  <desc id="riosFlowDesc">Messy repetitive work flows into the RiosAI core and emerges as completed tasks and hours freed up for the business.</desc>
+
+  <defs>
+    <!-- Subtle dot grid that echoes the brand's patterned background -->
+    <pattern id="riosGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1" fill="#FF7A1A" fill-opacity="0.07"/>
+    </pattern>
+
+    <!-- Flow line gradient (amber -> rios orange -> deep orange) -->
+    <linearGradient id="riosFlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#FFB347"/>
+      <stop offset="50%" stop-color="#FF7A1A"/>
+      <stop offset="100%" stop-color="#FF4500"/>
+    </linearGradient>
+
+    <!-- Radial glow behind the core -->
+    <radialGradient id="riosGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%"  stop-color="#FF7A1A" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#FF7A1A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Arrow marker for flow lines -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#FF7A1A"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="#161210"/>
+  <rect width="400" height="400" fill="url(#riosGrid)"/>
+
+  <!-- ============ TOP: INPUTS ============ -->
+  <g font-family="DM Sans, system-ui, sans-serif">
+    <text x="200" y="42" text-anchor="middle" fill="#8A8480" font-size="11" font-weight="700" letter-spacing="2">REPETITIVE WORK IN</text>
+
+    <!-- Input card: Email -->
+    <g transform="translate(50,60)">
+      <rect width="78" height="56" rx="10" fill="#0F0D0B" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <rect x="14" y="18" width="50" height="28" rx="3" fill="none" stroke="#8A8480" stroke-width="1.6"/>
+      <path d="M14,21 L39,38 L64,21" fill="none" stroke="#8A8480" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Input card: Document -->
+    <g transform="translate(161,60)">
+      <rect width="78" height="56" rx="10" fill="#0F0D0B" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <path d="M28,16 L46,16 L54,24 L54,42 L28,42 Z" fill="none" stroke="#8A8480" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M46,16 L46,24 L54,24" fill="none" stroke="#8A8480" stroke-width="1.6" stroke-linejoin="round"/>
+      <line x1="32" y1="30" x2="50" y2="30" stroke="#8A8480" stroke-width="1.4"/>
+      <line x1="32" y1="35" x2="46" y2="35" stroke="#8A8480" stroke-width="1.4"/>
+    </g>
+
+    <!-- Input card: Spreadsheet / data -->
+    <g transform="translate(272,60)">
+      <rect width="78" height="56" rx="10" fill="#0F0D0B" stroke="#FFFFFF" stroke-opacity="0.10"/>
+      <rect x="20" y="18" width="38" height="22" rx="2" fill="none" stroke="#8A8480" stroke-width="1.4"/>
+      <line x1="20" y1="25" x2="58" y2="25" stroke="#8A8480" stroke-width="1.2"/>
+      <line x1="20" y1="32" x2="58" y2="32" stroke="#8A8480" stroke-width="1.2"/>
+      <line x1="33" y1="18" x2="33" y2="40" stroke="#8A8480" stroke-width="1.2"/>
+      <line x1="46" y1="18" x2="46" y2="40" stroke="#8A8480" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <!-- Flow lines from inputs to center -->
+  <g stroke="url(#riosFlow)" stroke-width="1.6" fill="none" stroke-dasharray="4 4" opacity="0.85">
+    <path d="M89,120 C 100,150 160,170 195,188" />
+    <path d="M200,120 L 200,188" />
+    <path d="M311,120 C 300,150 240,170 205,188" />
+  </g>
+
+  <!-- ============ CENTER: RIOSAI CORE ============ -->
+  <g transform="translate(200,225)">
+    <!-- Glow halo -->
+    <circle r="86" fill="url(#riosGlow)"/>
+    <!-- Outer ring -->
+    <circle r="58" fill="none" stroke="#FF7A1A" stroke-opacity="0.35" stroke-dasharray="3 5"/>
+    <!-- Core disc -->
+    <circle r="44" fill="#0F0D0B" stroke="#FF7A1A" stroke-width="1.6"/>
+    <!-- Infinity icon (echoes the logo) -->
+    <g fill="none" stroke="#FF7A1A" stroke-width="3.2" stroke-linecap="round">
+      <path d="M -22,0 C -22,-12 -10,-12 0,0 C 10,12 22,12 22,0 C 22,-12 10,-12 0,0 C -10,12 -22,12 -22,0 Z"/>
+    </g>
+    <!-- Label -->
+    <text y="78" text-anchor="middle" fill="#FF7A1A" font-family="Syne, system-ui, sans-serif" font-size="11" font-weight="800" letter-spacing="2.5">THE RIOSAI CORE</text>
+  </g>
+
+  <!-- Flow lines from center to outputs -->
+  <g stroke="url(#riosFlow)" stroke-width="1.6" fill="none" stroke-dasharray="4 4" opacity="0.85">
+    <path d="M180,290 C 160,308 130,314 105,320"/>
+    <path d="M220,290 C 240,308 270,314 295,320"/>
+  </g>
+
+  <!-- ============ BOTTOM: OUTPUTS ============ -->
+  <g font-family="DM Sans, system-ui, sans-serif">
+    <!-- Output card: Tasks done (left) -->
+    <g transform="translate(20,320)">
+      <rect width="170" height="60" rx="10" fill="#0F0D0B" stroke="#FF7A1A" stroke-opacity="0.45"/>
+      <circle cx="24" cy="30" r="11" fill="#FF7A1A" fill-opacity="0.15"/>
+      <path d="M19,30 L23,34 L30,22" fill="none" stroke="#FF7A1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="44" y="25" fill="#F4F2EE" font-size="12" font-weight="700">Routed &amp; drafted</text>
+      <text fill="#8A8480" font-size="10" font-weight="500">
+        <tspan x="44" y="40">Human-approved</tspan>
+        <tspan x="44" y="52">before sending</tspan>
+      </text>
+    </g>
+
+    <!-- Output card: Hours back (right) -->
+    <g transform="translate(210,320)">
+      <rect width="170" height="60" rx="10" fill="#0F0D0B" stroke="#FF7A1A" stroke-opacity="0.45"/>
+      <text x="16" y="38" fill="#FF7A1A" font-family="Syne, system-ui, sans-serif" font-size="22" font-weight="800">+8h</text>
+      <text x="60" y="25" fill="#F4F2EE" font-size="12" font-weight="700">/ week back</text>
+      <text fill="#8A8480" font-size="10" font-weight="500">
+        <tspan x="60" y="40">Typical first</tspan>
+        <tspan x="60" y="52">project</tspan>
+      </text>
+    </g>
+
+    <text x="200" y="395" text-anchor="middle" fill="#8A8480" font-size="11" font-weight="700" letter-spacing="2">TIME FREED UP</text>
+  </g>
+</svg>
